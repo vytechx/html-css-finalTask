@@ -86,7 +86,7 @@ main {
 .signup-button:active {
   background-color: #B2D235; 
 }
-footer {
+.footer-bottom {
     background-color: #222;
     color: #f2f2f2;
     text-align: center;
@@ -94,6 +94,40 @@ footer {
     bottom: 0;
     width: 100%;
     height: 82px;
+    position: relative;
+}
+
+.footer-top-container {
+    width: 100%;
+    height: 308px;
+    background-color: #f5f5f5;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.footer-item {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+    display: block;
+}
+
+.footer-item h3{
+    font-weight: bold;
+    padding-bottom: 12px;
+    color: #B2D235;
+}
+
+.footer-logos{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 30px 0 30px 0;
+    width: 100%;
+    justify-content: center;
+    position: relative;
 }
 
 /* Search Section */
@@ -156,6 +190,7 @@ footer {
     padding: 0 10px;
 }
 
+/* Explore Listings Section */
 .grid-container {
     width: 100%;
     background-color: #fafafa;
