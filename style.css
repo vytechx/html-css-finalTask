@@ -412,3 +412,131 @@ main {
     background-color: transparent;
     border: #B2D235 2px solid;
 }
+
+/* Featured Listings Section(Cards) */
+.card{
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 300px;
+    margin: 20px;
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-info{
+    padding: 15px;
+    position: relative;
+}
+
+.apartment-name{
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.apartment-distance{
+    position: absolute;
+    top: 15px;
+    right: 16px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #22222280;
+}
+
+.apartment-distance img{
+    width: 7.5px;
+    height: 10px;
+}
+
+.apartment-price{
+    position: absolute;
+    bottom: 13px;
+    left: 16px;
+}
+
+.apartment-icons{
+    font-size: 12px;
+    font-weight: 400;
+    color: #22222280;
+    margin-right: 10px;
+    line-height: 20px;
+    vertical-align: middle;
+}
+
+.apartment-icons img{
+    width: 12px;
+    height: 12px;
+    vertical-align: middle;
+}
+
+.apt-icon-list{
+    left: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.apartment-location{
+    font-size: 14px;
+    font-weight: 400;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.apartment-icons:nth-child(n){
+    vertical-align: baseline;
+}
+
+.card hr{
+    width: 100%;
+    border: 1px solid #D8D8D8;
+}
+
+.card-info-bottom{
+    padding: 15px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.apartment-price{
+    font-size: 18px;
+    font-weight: bold;
+    justify-content: flex-start;
+}
+
+.action-icon-container{
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.action-icon{
+    cursor: pointer;
+    background-color: #2222222A;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+}
+
+/* .action-icon:active{
+    background-color: #B2D235;
+}
+
+.action-icon:active img{
+    filter: invert(1);
+} */
+
