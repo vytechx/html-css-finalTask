@@ -354,7 +354,7 @@ main {
   .box5 { display: none; }
 }
 @media (min-width: 850px) {
-    .dot-navigation {
+    #explore-dot-navigation {
         display: none;
     }
 }
@@ -414,13 +414,23 @@ main {
 }
 
 /* Featured Listings Section(Cards) */
+
+.card-container {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
 .card{
     background-color: #fff;
     border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     overflow: hidden;
     width: 300px;
     margin: 20px;
+    position: relative;
 }
 
 .card-image {
@@ -532,11 +542,81 @@ main {
     border: none;
 }
 
-/* .action-icon:active{
+.action-icon:hover{
     background-color: #B2D235;
 }
 
-.action-icon:active img{
-    filter: invert(1);
-} */
+.action-icon:hover img{
+    filter: brightness(0) invert(1);
+}
 
+.indicator-red{
+    /* position: absolute;
+    top: 17px;
+    left: 16px; */
+    background-color: #FE5D26;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 10px;
+    font-weight: 400;
+    border-radius: 4px;
+    /* z-index: 2; */
+    width: 62px;
+    height: 21px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.indicator-green{
+    /* position: absolute;
+    top: 17px;
+    left: 16px; */
+    background-color: #B2D235;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 10px;
+    font-weight: 400;
+    border-radius: 4px;
+    /* z-index: 2; */
+    width: 62px;
+    height: 21px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.indicator-container{
+    position: absolute;
+    top: 17px;
+    left: 16px;
+    display: flex;
+    /* flex-direction: column; */
+    gap: 10px;
+    z-index: 2;
+}
+
+.owner-image{
+    position: absolute;
+    top: 129px;
+    right: 16px;
+    width: 41px;
+    height: auto;
+    /* border-radius: 50%; */
+    /* object-fit: cover; */
+    /* object-position: top; */
+    z-index: 2;
+    clip-path: circle(20px at 50% 25px);
+}
+
+@media (max-width: 1024px) {
+    .card:nth-child(3) {
+        display: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .card:nth-child(2) {
+        display: none;
+    }
+}

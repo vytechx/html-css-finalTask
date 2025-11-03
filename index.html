@@ -46,8 +46,73 @@
             <div class="card-container">
                 <div class="card">
                     <img src="assets/Listing1.png" alt="Listing 1" class="card-image"/>
-                    <!-- <div class="indicator-red">New</div> -->
-                     <!-- <div class="owner-image-container"><img src="assets/owner.png"></div> -->
+                    <div class="indicator-container">
+                        <div class="indicator-red">New</div>
+                    </div>
+                    <img src="assets/owner.png" class="owner-image">
+                    <div class="card-info">
+                        <div class="apartment-name">Apartment#1</div>
+                        <div class="apartment-location">Bronx, NY 10459</div>
+                        <div class="apartment-distance"><img src="assets/location-pin.svg"> 1.1km away</div>
+                        <div class="apt-icon-list">
+                            <span class="apartment-icons">2 <img src="assets/bedroom.svg"></span>
+                            <img src="assets/wifi.svg" class="apartment-icons">
+                            <span class="apartment-icons">1 <img src="assets/bathtub.svg"></span>
+                            <img src="assets/air-conditioner.svg" class="apartment-icons">
+                            <img src="assets/bench.svg" class="apartment-icons">
+                        </div>
+                    </div>
+                    <hr/>
+                    <div class="card-info-bottom">
+                        <div class="apartment-price">$30,000</div>
+                        <div class="action-icon-container">
+                            <button class="action-icon">
+                                <img src="assets/like.svg" alt="Heart Icon"/>
+                            </button>
+                            <button class="action-icon">
+                                <img src="assets/share.svg" alt="Share Icon"/>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="assets/Listing2.png" alt="Listing 2" class="card-image"/>
+                    <div class="indicator-container">
+                        <div class="indicator-green">Rent</div>
+                    </div>
+                    <img src="assets/owner.png" class="owner-image">
+                    <div class="card-info">
+                        <div class="apartment-name">Apartment#1</div>
+                        <div class="apartment-location">Bronx, NY 10459</div>
+                        <div class="apartment-distance"><img src="assets/location-pin.svg"> 1.1km away</div>
+                        <div class="apt-icon-list">
+                            <span class="apartment-icons">2 <img src="assets/bedroom.svg"></span>
+                            <img src="assets/wifi.svg" class="apartment-icons">
+                            <span class="apartment-icons">1 <img src="assets/bathtub.svg"></span>
+                            <img src="assets/air-conditioner.svg" class="apartment-icons">
+                            <img src="assets/bench.svg" class="apartment-icons">
+                        </div>
+                    </div>
+                    <hr/>
+                    <div class="card-info-bottom">
+                        <div class="apartment-price">$123/Month</div>
+                        <div class="action-icon-container">
+                            <button class="action-icon">
+                                <img src="assets/like.svg" alt="Heart Icon"/>
+                            </button>
+                            <button class="action-icon">
+                                <img src="assets/share.svg" alt="Share Icon"/>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="assets/Listing3.png" alt="Listing 3" class="card-image"/>
+                    <div class="indicator-container">
+                        <div class="indicator-red">New</div>
+                        <div class="indicator-green">Sale</div>
+                    </div>
+                    <img src="assets/owner.png" class="owner-image">
                     <div class="card-info">
                         <div class="apartment-name">Apartment#1</div>
                         <div class="apartment-location">Bronx, NY 10459</div>
@@ -74,12 +139,23 @@
                     </div>
                 </div>
             </div>
+            <nav class="dot-navigation">
+                <ul>
+                    <li class="active"></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+            </nav>
         </section>
         <section class="section">
             <div class="section-title"><p>Explore our Listings</p></div>
             <div class="grid-container">
                 <div class="grid-item box1" style="grid-area: box1"><img src="assets/newYork.png" alt="New York"><p class="listing-location">New York</p><p class="listing-count"><span class="colored-number">2 </span>Listings</p>
-                    <nav class="dot-navigation">
+                    <nav class="dot-navigation" id="explore-dot-navigation">
                         <ul>
                             <li class="active"></li>
                             <li></li>
