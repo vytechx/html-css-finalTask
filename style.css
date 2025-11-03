@@ -257,7 +257,7 @@ main {
     font-size: 1em;
     padding: 10px 20px;
     border-radius: 30px;
-    color: #222;
+    color: #fff;
     font-weight: bold;
 }
 
@@ -623,6 +623,10 @@ main {
 
 /* Events Section */
 
+.events-section{
+    background-color: #FAFAFA;
+}
+
 .sub-titles {
     display: flex;
     justify-content: center;
@@ -744,3 +748,135 @@ main {
     }
 }
 
+/* Network Section */
+.network-container{
+    /* width: 100%; */
+    display: flex;
+    /* flex-direction: space-between; */
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* gap: 10px; */
+    margin-top: 20px;
+    padding: 20px 6%;
+}
+.network-text{
+    font-size: 32px;
+    font-weight: 600;
+    color: #222222;
+    /* text-align: center; */
+}
+
+.network-text span{
+    color: #B2D235;
+}
+
+.network-subtext{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.info-section .greenbutton{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.icon-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+    grid-template-areas: "grid-icon1 grid-icon2 grid-icon3"
+                         "grid-icon4 grid-icon5 grid-icon6";
+}
+
+.icon-element{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+}
+
+.info-section{
+    max-width: 546px;
+    padding: 20px 0;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+}
+
+#seeMore{
+    width: 117px;
+    height: 40px;
+}
+
+/* Map Section */
+
+.map-container{
+    background-color: #FAFAFA;
+    background-image: url(assets/map.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 10;
+    height: 264px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+@media (max-width: 360px) {
+    .map-container{
+        background-image: url(assets/smallMap.png);
+        height: 549px;
+        width: 100%;
+    }
+}
+
+#address-search-bar{
+    max-width: 400px;
+    background-color: #fff;
+}
+
+#address-section{
+    padding: 0;
+}
+
+/* Join Us Section */
+/* 
+.joinUs-container{
+    width: 100%;
+    background-color: #B2D235;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#joinUs-section{
+    padding: 0;
+}
+
+.whitebutton{
+    background-color: #fff; 
+    border: none; 
+    cursor: pointer; 
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: #222;
+    font-weight: bold;
+    width: 120px;
+    height: 38px;
+}
+
+.joinUs-container p{
+    color: #fff;
+    font-size: 22px;
+    font-weight: 600;
+} */
