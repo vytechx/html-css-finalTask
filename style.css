@@ -610,13 +610,137 @@ main {
 }
 
 @media (max-width: 1024px) {
-    .card:nth-child(3) {
+    #listing-card:nth-child(3) {
         display: none;
     }
 }
 
 @media (max-width: 700px) {
-    .card:nth-child(2) {
+    #listing-card:nth-child(2) {
         display: none;
     }
 }
+
+/* Events Section */
+
+.sub-titles {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.event-tabs {
+    list-style: none;
+    display: flex;
+    gap: 36px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #22222280;
+    cursor: pointer;
+}
+
+.event-tabs #active {
+    color: #B2D235;
+    border-bottom: 3px solid #B2D235;
+    padding-bottom: 8px;
+}
+
+.event-title{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+#event-card{
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.event-time-place{
+    font-size: 12px;
+    font-weight: 400;
+    color: #22222280;
+    margin-top: 10px;
+}
+
+#event-action-icon-container{
+    position: absolute;
+    top: 16px;
+    right: 16px;
+}
+
+#add-icon{
+    background-color: #fff;
+}
+
+.headcount{
+    position: absolute;
+    bottom: 16px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.green-count{
+    color: #B2D235;
+    font-weight: 400;
+    font-size: 12px;
+}
+
+.event-date{
+    position: absolute;
+    top: 0;
+    right: 16px;
+    background-color: #B2D235;
+    color: #fff;
+    /* padding: 0px 0px; */
+    font-size: 22px;
+    font-weight: 400;
+    border-radius: 4px;
+    width: 63px;
+    height: 57px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.event-date p{
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* .left-arrow, .right-arrow{
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 3;
+}
+
+.right-arrow{
+    transform: scaleX(-1);
+}
+
+#event-container {
+    position: relative;
+} */
+
+@media (max-width: 1300px) {
+    #event-card:nth-child(4) {
+        display: none;
+    }
+}
+
+@media (max-width: 950px) {
+    #event-card:nth-child(3) {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    #event-card:nth-child(2) {
+        display: none;
+    }
+}
+
