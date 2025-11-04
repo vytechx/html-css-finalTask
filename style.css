@@ -751,22 +751,25 @@ body {
     line-height: 1.3;
 }
 
-/* .left-arrow, .right-arrow{
-    position: absolute;
+.left-arrow, .right-arrow{
+    position: relative;
     top: 50%;
     left: 0;
     transform: translateY(-50%);
     cursor: pointer;
     z-index: 3;
 }
-
+.left-arrow{
+    margin-right: -56px;
+}
 .right-arrow{
+    margin-left: -56px;
     transform: scaleX(-1);
 }
 
 #event-container {
     position: relative;
-} */
+}
 
 @media (max-width: 1300px) {
     #event-card:nth-child(4) {
