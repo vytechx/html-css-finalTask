@@ -2,9 +2,9 @@
         margin: 0;
         padding: 0;
         box-sizing: border-box;
+        font-family: Montserrat;
 }
 body {
-        font-family: Montserrat;
         line-height: 1.6;
         background-color: #fff;
         color: #222;
@@ -13,8 +13,8 @@ body {
 
 .section {
     width: 100vw;
-    /* margin: 20px 0; */
-    padding: 0;
+    padding: 32px 0;
+    /* padding: 0; */
 }
 
 /* Header & Footer */
@@ -35,6 +35,9 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    height: 80px;
+    font-size: 14px;
+    font-weight: 500;
 }
 
 @media (max-width: 910px) {
@@ -75,12 +78,11 @@ body {
 
 .topnav a {
   display: block;
-  color: #f2f2f2;
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
-  font-size: 17px;
-  border-radius: 10px;
+  border-radius: 35px;
+  color: #fff;
 }
 
 .logo {
@@ -107,13 +109,19 @@ body {
   cursor: pointer; 
   font-size: 1em;
 
-  display: block;
-  color: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
   border-radius: 30px;
-}.signup-button:hover {
+  width: 117px;
+  height: 40px;
+}
+
+.signup-button:hover {
   background-color: #ddd;
   color: #222;
 }
@@ -143,8 +151,9 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
-    align-items: center;
+    align-items: top;
     /* margin: 20px 0; */
+    /* justify-content: space-evenly; */
 }
 
 .footer-item {
@@ -154,6 +163,17 @@ body {
     display: block;
 }
 
+#footer-reverifi{
+    width: 120p;
+    height: 60px;
+    vertical-align: middle;
+    margin-bottom: 28px;
+}
+
+#contact-info{
+    line-height: 2;
+}
+
 #footer-item-title{
     font-weight: bold;
     padding-bottom: 12px;
@@ -161,7 +181,21 @@ body {
     font-size: 18px;
 }
 
-.footer-item p{
+.footer-links{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-links a{
+    text-decoration: none;
+    color: #6F7076;
+}
+
+.footer-links li{
     font-size: 14px;
 }
 
@@ -180,33 +214,38 @@ body {
 }
 
 .search-bar-footer {
-    width: 100%;
-    min-width: 320px;
-    padding: 12px 20px;
+    /* width: 100%; */
+    width: 319px;
+    height: 38px;
+    padding: 12px 0px 11px 15px;
     box-sizing: border-box;
     border-radius: 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border: 1px solid #ccc;
     background-color: #fff;
 }
 .footer-searchbar{
     border: none;
-    flex-grow: 1;
     border-radius: 30px;
+    font-weight: 500;
+    font-size: 12px;
+    width: 172px;
 }
 
 .search-button-footer{
     background-color: #B2D235; 
     border: none; 
     cursor: pointer; 
-    padding: 10px 20px;
+    /* padding: 10px 20px; */
     border-radius: 30px;
     color: #222;
     font-size: 12px;
     color: #ffffff;
     width: 120px;
+    height: 38px;
+    font-weight: 600;
+    font-size: 12px;
 }
 
 #subscribe-newsletter{
@@ -321,6 +360,10 @@ body {
 }
 
 /* Explore Listings Section */
+
+#explore-section {
+    background-color: #FAFAFA;
+}
 .grid-container {
     width: 100%;
     background-color: #fafafa;
@@ -869,6 +912,7 @@ body {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    padding: 0 10px;
 }
 
 @media (max-width: 360px) {
@@ -880,8 +924,10 @@ body {
 }
 
 #address-search-bar{
+    width: 100%;
     max-width: 400px;
     background-color: #fff;
+    margin: 0 10px;
 }
 
 #address-section{
