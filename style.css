@@ -141,6 +141,9 @@ body {
     background-color: var(--green-main);
 }
 
+/* Footer Secton */
+
+/* Footer Bottom Part */
 .footer-bottom {
     align-items: center;
     background-color: var(--black-color);
@@ -156,6 +159,8 @@ body {
     width: 100%;
 }
 
+
+/* Footer Top Part */
 .footer-top-container {
     /* justify-content: space-evenly;*/
     align-items: top;
@@ -399,10 +404,11 @@ body {
     }
 }
 
+/* The following  3 media queries get rid of the last column of the grid as the screen shrinks */
 @media (max-width: 1400px) {
     .grid-container {
         grid-template-areas: "box1 box1 box2 box3" "box1 box1 box5 box6";
-    grid-template-columns: minmax(250px, 1fr)minmax(250px, 1fr)minmax(250px, 1fr)minmax(250px, 1fr);
+        grid-template-columns: minmax(250px, 1fr)minmax(250px, 1fr)minmax(250px, 1fr)minmax(250px, 1fr);
     }
 
     .box4 {
@@ -417,7 +423,7 @@ body {
 @media (max-width: 1090px) {
     .grid-container {
         grid-template-areas: "box1 box1 box2" "box1 box1 box5";
-    grid-template-columns: minmax(250px, 1fr)minmax(250px, 1fr)minmax(250px, 1fr);
+        grid-template-columns: minmax(250px, 1fr)minmax(250px, 1fr)minmax(250px, 1fr);
     }
 
     .box3 {
@@ -432,7 +438,7 @@ body {
 @media (max-width: 850px) {
     .grid-container {
         grid-template-areas: "box1 box1" "box1 box1";
-    grid-template-columns: minmax(250px, 1fr)minmax(250px, 1fr);
+        grid-template-columns: minmax(250px, 1fr)minmax(250px, 1fr);
     }
 
     .box2 {
@@ -688,6 +694,8 @@ body {
     z-index: 2;
 }
 
+/* Hide the last card as the screen shrinks */
+
 @media (max-width: 1024px) {
     #listing-card:nth-child(3) {
         display: none;
@@ -818,6 +826,7 @@ body {
     position: relative;
 }
 
+/* Hide the last card as the screen shrinks */
 @media (max-width: 1300px) {
     #event-card:nth-child(4) {
         display: none;
