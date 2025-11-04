@@ -13,15 +13,11 @@ body {
 
 .section {
     width: 100vw;
-    margin: 20px 0;
+    /* margin: 20px 0; */
     padding: 0;
 }
 
 /* Header & Footer */
-
-main {
-    margin-bottom: 82px; /* Space for the footer */
-}
 .topnav ul {
   list-style-type: none;
   margin: 0;
@@ -128,11 +124,16 @@ main {
     background-color: #222;
     color: #f2f2f2;
     text-align: center;
-    padding: 20px 0;
+    padding: 38px 0;
     bottom: 0;
     width: 100%;
-    height: 82px;
+    /* height: 82px; */
     position: static;
+    font-weight: 400;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .footer-top-container {
@@ -236,6 +237,12 @@ main {
     min-width: 360px;
 }
 
+@media(max-width: 860px){
+    .flex-item{
+        flex-basis: 100%;
+    }
+}
+
 .search-item{
     padding: 0 20px;
 }
@@ -332,8 +339,9 @@ main {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 8px;
+    border-radius: 10px;
     filter: brightness(50%);
+    overflow: hidden;
 }
 .grid-item {
     position: relative;
@@ -415,9 +423,9 @@ main {
     width: fit-content;
     position: relative;
     bottom: 20px;
-    left: 50%;
+    left: 50vw;
     transform: translateX(-50%);
-    z-index: 10;
+    z-index: 2;
 }
 
 .dot-navigation ul {
@@ -560,7 +568,7 @@ main {
 
 .action-icon{
     cursor: pointer;
-    background-color: #2222222A;
+    background-color: #F4F4F4;
     border-radius: 50%;
     width: 24px;
     height: 24px;
@@ -588,7 +596,6 @@ main {
     font-size: 10px;
     font-weight: 400;
     border-radius: 4px;
-    /* z-index: 2; */
     width: 62px;
     height: 21px;
     display: flex;
@@ -606,7 +613,6 @@ main {
     font-size: 10px;
     font-weight: 400;
     border-radius: 4px;
-    /* z-index: 2; */
     width: 62px;
     height: 21px;
     display: flex;
@@ -701,6 +707,10 @@ main {
 
 #add-icon{
     background-color: #fff;
+}
+
+#add-icon:hover{
+    background-color: #B2D235;
 }
 
 .headcount{
@@ -850,7 +860,7 @@ main {
     background-image: url(assets/map.png);
     background-repeat: no-repeat;
     background-position: center;
-    z-index: 10;
+    z-index: 2;
     height: 264px;
     display: flex;
     justify-content: center;
@@ -876,15 +886,31 @@ main {
 }
 
 /* Join Us Section */
-/* 
+
 .joinUs-container{
     width: 100%;
     background-color: #B2D235;
     display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 9px;
+}
+
+.joinUs-container p{
+    display: flex;
     justify-content: center;
     align-items: center;
-    flex-direction: column;
-    gap: 20px;
+    flex-wrap: nowrap;
+    gap: 10px;
+
+}
+
+.white-logo{
+    width: 3.45em;
+    min-width: 60px;
+    aspect-ratio: 2 / 1;
 }
 
 #joinUs-section{
@@ -907,6 +933,7 @@ main {
 
 .joinUs-container p{
     color: #fff;
-    font-size: 22px;
+    font-size: clamp(16px, 3vw, 22px);
     font-weight: 600;
-} */
+    text-wrap: nowrap;
+}
